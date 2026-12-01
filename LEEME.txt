@@ -1,0 +1,22 @@
+MARCOS & JEANETH — NUESTRA BODA
+
+Estilo de la tarjeta física llevado a digital: dorado, rubor y marfil, rosas rosadas/durazno/blancas con hojas y detalles dorados, palomas y floritura dorada.
+PORTADA: "Nuestra Boda", dos palomas que aletean a los lados de un corazón dorado M&J que late. Al tocar el corazón: estallido de pétalos y destellos, las palomas salen volando, empieza la música (El Negro Palma) y se abre la invitación.
+ANIMACIONES: nombres que se escriben letra por letra en dorado, pétalos que caen, palomas que cruzan la pantalla cada tanto, flores que se mecen, fotos que se revelan con brillo, calendario con corazón latiendo en el sábado 5, cuenta regresiva.
+BOTONES: paloma = pausar/reanudar animaciones; nota musical = pausar/continuar música; fotos ampliables; ubicación; llamar a los celulares; confirmar por WhatsApp.
+
+DATOS
+Fecha: sábado 5 de diciembre de 2026, 13:30.
+Ceremonia: Iglesia San Lorenzo de Colcapirhua.
+Recepción: domicilio particular, Km 9, calle Sucre, zona Esquilan Chijllawiry (trufi San Isidro o Radio Móvil Valencia). Cel. 78522120 · 64878710.
+Confirmación: WhatsApp +591 79731686.
+
+FOTOS: recortadas para quitar la marca "Dola AI" y con retoque suave (tono cálido, luz de estudio en los bordes). Marco dorado doble con arreglo de rosas en la base.
+
+UBICACIONES — IMPORTANTE
+Los códigos QR de la tarjeta impresa están DESACTIVADOS (abren una página de QR.io que pide pagar un plan).
+En invitacion.js, al inicio:
+  LINK_IGLESIA  = búsqueda de Google Maps de la iglesia (provisional; reemplazar por el enlace exacto)
+  LINK_DOMICILIO = https://maps.app.goo.gl/VgJUBXq83Qu7DQ9W6
+
+PUBLICAR: repositorio MARCOS-Y-JEANETH en digitalpro-invitaciones. Todo está en la raíz (sin carpetas): selecciona TODOS los archivos y arrástralos juntos, incluido .nojekyll. Activa GitHub Pages.
